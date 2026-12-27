@@ -18,7 +18,13 @@ and fix it with evidence, not guesses.
 
 | | Problem | Result |
 |---|---|---|
-| [01](https://github.com/layer9ops/case-studies/tree/main/case-01-intermittent-throughput) | Ping was green, throughput was dead | 20–80 → 250–450 Mbit/s, latency spikes gone |
+| [01](https://github.com/layer9ops/case-studies/tree/main/case-01-intermittent-throughput) | Ping was green, throughput was dead | 20–80 → 250–450 Mbit/s; failed probes 5% → 0% |
+
+**Tools**
+
+| | What it does |
+|---|---|
+| [pathwatch](https://github.com/layer9ops/pathwatch) | Scheduled network path probes with automatic incident snapshots. Bash + systemd, optional Grafana. |
 
 **Stack**
 
