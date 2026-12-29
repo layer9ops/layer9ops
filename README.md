@@ -25,6 +25,7 @@ and fix it with evidence, not guesses.
 | | What it does |
 |---|---|
 | [pathwatch](https://github.com/layer9ops/pathwatch) | Scheduled network path probes with automatic incident snapshots. Bash + systemd, optional Grafana. |
+| [vps_baseline](https://github.com/layer9ops/ansible-role-vps-baseline) | Ansible role: safe baseline for a fresh VPS — key-only SSH with a lockout guard, ufw, BBR, auto-updates. |
 | [infra-backup](https://github.com/layer9ops/infra-backup) | Back up server configs to git over SSH, secrets encrypted with sops + age. |
 
 **Stack**
