@@ -25,6 +25,7 @@ and fix it with evidence, not guesses.
 | | What it does |
 |---|---|
 | [pathwatch](https://github.com/layer9ops/pathwatch) | Scheduled network path probes with automatic incident snapshots. Bash + systemd, optional Grafana. |
+| [infra-backup](https://github.com/layer9ops/infra-backup) | Back up server configs to git over SSH, secrets encrypted with sops + age. |
 
 **Stack**
 
