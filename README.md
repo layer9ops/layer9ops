@@ -28,6 +28,10 @@ and fix it with evidence, not guesses.
 | [vps_baseline](https://github.com/layer9ops/ansible-role-vps-baseline) | Ansible role: safe baseline for a fresh VPS — key-only SSH with a lockout guard, ufw, BBR, auto-updates. |
 | [infra-backup](https://github.com/layer9ops/infra-backup) | Back up server configs to git over SSH, secrets encrypted with sops + age. |
 
+**Writing**
+
+- [Ping was green, throughput was dead](https://dev.to/layer9ops/ping-was-green-throughput-was-dead-catching-an-intermittent-network-problem-between-two-vps-c86) — catching an intermittent network problem between two VPS providers (dev.to)
+
 **Stack**
 
 Linux · TCP/IP · BBR · mtr · ss · curl · iperf3 · Telegraf · InfluxDB · Grafana · Docker · ufw · CDN · bash · systemd
