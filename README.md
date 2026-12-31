@@ -32,6 +32,7 @@ and fix it with evidence, not guesses.
 **Writing**
 
 - [Ping was green, throughput was dead](https://dev.to/layer9ops/ping-was-green-throughput-was-dead-catching-an-intermittent-network-problem-between-two-vps-c86) — catching an intermittent network problem between two VPS providers (dev.to)
+- [Readable, secret-free Docker logs with Fluent Bit, and the traps on the way](https://dev.to/layer9ops/readable-secret-free-docker-logs-with-fluent-bit-and-the-traps-on-the-way-4ep6)
 
 **Stack**
 
