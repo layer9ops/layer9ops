@@ -13,6 +13,7 @@ and fix it with evidence, not guesses.
 - **Network monitoring that answers real questions** — synthetic probes, automatic incident snapshots, Telegraf + InfluxDB + Grafana
 - **Provider selection and migration by measurement** — test before you move, compare before and after, keep a rollback path
 - **Hardening and resilience** — origin behind a CDN, firewall allow-lists, key-only SSH, health-checked failover
+- **Ops tooling that stays boring** — log pipelines without leaked secrets, config backups with encrypted secrets, Ansible roles tested in CI
 
 **Case studies**
 
@@ -37,9 +38,6 @@ and fix it with evidence, not guesses.
 **Stack**
 
 Linux · TCP/IP · BBR · mtr · iperf3 · Docker · Fluent Bit · Lua · Python · bash · systemd · Ansible · GitHub Actions · Telegraf · InfluxDB · Grafana · sops + age · ufw · CDN
-
-**Ops tooling that stays boring** 
-— log pipelines without leaked secrets, config backups with encrypted secrets, Ansible roles tested in CI
 
 ---
 
